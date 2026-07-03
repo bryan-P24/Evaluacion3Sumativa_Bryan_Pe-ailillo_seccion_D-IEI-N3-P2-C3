@@ -2,9 +2,7 @@ from pymongo import MongoClient
 import re
 import os
 
-# ==================================
 # CONEXION A MONGODB
-# ==================================
 
 try:
     cliente = MongoClient("mongodb://localhost:27017/")
@@ -23,9 +21,9 @@ except Exception as e:
 def limpiar_pantalla():
     os.system('cls' if os.name == 'nt' else 'clear')
 
-# ==================================
+
 # LISTAR EVENTOS (OPCION 1)
-# ==================================
+
 
 def listar_eventos():
     limpiar_pantalla()
@@ -59,9 +57,8 @@ def listar_eventos():
     print("\n--------------------")
     input("\nPresione Enter para volver al menu...")
 
-# ==================================
+
 # BUSCAR INVITADOS CON REGEX (OPCION 2)
-# ==================================
 
 def buscar_invitados():
     limpiar_pantalla()
@@ -101,9 +98,9 @@ def buscar_invitados():
     print("\n--------------------")
     input("\nPresione Enter para volver al menu...")
 
-# ==================================
+
 # INVITADOS ACTIVOS (OPCION 3)
-# ==================================
+
 
 def invitados_activos():
     limpiar_pantalla()
@@ -131,9 +128,8 @@ def invitados_activos():
     print("\n--------------------")
     input("\nPresione Enter para volver al menu...")
 
-# ==================================
+
 # BUSCAR CONFIRMADOS POR EVENTO (OPCION 4)
-# ==================================
 
 def invitado_confirmado():
     limpiar_pantalla()
@@ -202,9 +198,9 @@ def invitado_confirmado():
     print("\n--------------------")
     input("\nPresione Enter para volver al menu...")
 
-# ==================================
+
 # BUSCAR EVENTO POR CODIGO (OPCION 5)
-# ==================================
+
 
 def buscar_evento_codigo():
     limpiar_pantalla()
@@ -236,9 +232,9 @@ def buscar_evento_codigo():
     print("\n--------------------")
     input("\nPresione Enter para volver al menu...")
 
-# ==================================
+
 # BUSCAR POR DOMINIO DE CORREO (OPCION 6)
-# ==================================
+
 
 def validar_correo():
     limpiar_pantalla()
@@ -278,9 +274,8 @@ def validar_correo():
     print("\n--------------------")
     input("\nPresione Enter para volver al menu...")
 
-# ==================================
+
 # LOOKUP + PIPELINE OPTIMIZADO (OPCION 7)
-# ==================================
 
 def eventos_invitados_lookup():
     limpiar_pantalla()
@@ -329,9 +324,8 @@ def eventos_invitados_lookup():
     print("\n--------------------")
     input("\nPresione Enter para volver al menu...")
 
-# ==================================
+
 # TOP 3 EVENTOS CON MAS CONFIRMADOS (OPCION 8)
-# ==================================
 
 def top_eventos():
     limpiar_pantalla()
@@ -378,9 +372,9 @@ def top_eventos():
     print("\n--------------------")
     input("\nPresione Enter para volver al menu...")
 
-# ==================================
+
 # MENU PRINCIPAL
-# ==================================
+
 
 while True:
     limpiar_pantalla()
